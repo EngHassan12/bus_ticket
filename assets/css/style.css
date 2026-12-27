@@ -1,0 +1,15 @@
+body { background: #eef4ff; }
+.navbar, .btn-primary, .table thead th { background-color: #0d47a1; }
+.btn-primary { border-color: #0d47a1; }
+.table thead th { color: #fff; }
+h2 { color: #0d47a1; }
+.card { border: 0; border-radius: 12px; }
+.auth-box { max-width: 380px; margin: 60px auto; }
+
+/* Kuraasta: 2 bidix, waddo dhexe, 2 midig */
+#seats { display: grid; grid-template-columns: repeat(2, 48px) 24px repeat(2, 48px); gap: 8px; width: 100%; }
+#seats:empty { display: none; }
+.seat { height: 42px; border: 2px solid #0d47a1; border-radius: 10px 10px 4px 4px; background: #fff; }
+.seat:nth-child(4n+3) { grid-column: 4; }
+.seat.selected { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+.seat:disabled { background: #c62828; border-color: #c62828; color: #fff; }
