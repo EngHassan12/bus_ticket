@@ -13,3 +13,9 @@ h2 { color: #0d47a1; }
 .seat:nth-child(4n+3) { grid-column: 4; }
 .seat.selected { background: #2e7d32; border-color: #2e7d32; color: #fff; }
 .seat:disabled { background: #c62828; border-color: #c62828; color: #fff; }
+
+.seat-box input { position: absolute; opacity: 0; }
+.seat-box span { display: block; padding: 8px 0; text-align: center; cursor: pointer; background: #fff; border: 2px solid #0d47a1; border-radius: 10px 10px 4px 4px; }
+.seat-box:nth-child(4n+3) { grid-column: 4; }
+.seat-box input:checked + span { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+.seat-box input:disabled + span { background: #c62828; border-color: #c62828; color: #fff; cursor: not-allowed; }
