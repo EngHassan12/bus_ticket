@@ -2,7 +2,7 @@ BUS TICKET RESERVATION SYSTEM - Group 20
 
 Group members
 1. Hassan Mukhtar Hassan - C1231003
-2. Abdullahi Jimacale - C1231004
+2. Abdullahi Jimacale - ------------
 
 Project information
 This MVC-style PHP application manages buses, routes, schedules, passenger
